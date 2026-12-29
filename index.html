@@ -4,89 +4,129 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Pritam Dash</title>
-  <meta name="description" content="Pritam Dash trains speech recognition models and works on AI safety.">
+  <meta name="description" content="Pritam Dash works on speech recognition and AI safety.">
+  <meta name="theme-color" content="#f5f6f4">
   <meta property="og:title" content="Pritam Dash">
   <meta property="og:description" content="Speech recognition and AI safety.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://ipritamdash.github.io/portfolio/">
   <link rel="canonical" href="https://ipritamdash.github.io/portfolio/">
-  <link rel="preload" href="schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%232f5d50'/><text x='16' y='22' font-family='Georgia,serif' font-size='18' fill='white' text-anchor='middle'>P</text></svg>">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M4 13v6M10 8v16M16 3v26M22 10v12M28 14v4' stroke='%231f2a3a' stroke-width='3' stroke-linecap='round'/></svg>">
+  <link rel="preload" href="newsreader.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="site.css">
+  <script>document.documentElement.className = 'js';</script>
 </head>
 <body>
   <main>
-    <h1>Pritam Dash</h1>
-
-    <div class="row top">
-      <nav aria-label="Profiles">
-        <a href="mailto:ipritamdash@gmail.com">Email</a>
-        <a href="resume.pdf">Resume</a>
-        <a href="https://github.com/ipritamdash">GitHub</a>
-        <a href="https://huggingface.co/Tachyeon">Hugging Face</a>
-        <a href="https://www.linkedin.com/in/i-pritam-dash/">LinkedIn</a>
-      </nav>
-      <div class="intro">
-        <p>I train speech recognition models and try to break AI safety defences.</p>
-        <p>For <a href="https://drive.google.com/file/d/1bUnDGXMNN8E6CslgIo-qC94ALqU0xpHQ/view">BlockScribe</a> we got a diffusion language model to transcribe speech. In my <a href="https://github.com/ipritamdash/Safety">safety project</a> I work on speculative decoding, where a small model suggests the next words and a big model checks them. I want to see what happens if someone tampers with the small one.</p>
-        <p>Before that I worked on Greek speech models at <a href="https://trelis.com/">Trelis Research</a>. I'm also doing my master's in computer applications at Manipal University.</p>
+    <header>
+      <div class="scene" id="scene">
+        <svg viewBox="0 0 260 250" aria-hidden="true">
+          <defs><clipPath id="frame"><path d="M-20 -30H280V250H-20Z"/></clipPath></defs>
+          <g clip-path="url(#frame)">
+            <g class="arm">
+              <path d="M40 238 C22 222 18 196 24 172" fill="none" stroke="#2f4a7d" stroke-width="25" stroke-linecap="round"/>
+              <path d="M14 160 C10 146 13 138 18 139 L20 148 C19 134 23 130 27 132 L29 146 C30 133 35 131 38 135 L37 150 C42 143 47 145 45 150 L37 167 C31 174 18 172 14 160Z" fill="#c98a5e"/>
+            </g>
+            <path d="M22 262 C20 212 44 192 86 184 L138 184 C182 191 212 210 212 262Z" fill="#3a5a96"/>
+            <path d="M92 150 V186 C98 202 126 202 132 186 V150Z" fill="#b5774d"/>
+            <path d="M82 184 C90 212 134 212 142 184 L150 190 C142 226 82 226 74 190Z" fill="#2f4a7d"/>
+            <path d="M99 214v20M125 214v20" stroke="#f5f6f4" stroke-width="3.5" stroke-linecap="round"/>
+            <g class="guy">
+              <path d="M70 88 C70 54 90 42 112 42 C134 42 154 54 154 88 V112 C154 146 134 166 112 166 C90 166 70 146 70 112Z" fill="#d59a6d"/>
+              <path d="M70 106 C74 126 84 133 95 126 C104 119 120 119 129 126 C140 133 150 126 154 106 V112 C154 146 134 166 112 166 C90 166 70 146 70 112Z" fill="#a8765a"/>
+              <path d="M66 92 C58 54 72 30 98 30 C108 14 146 16 150 36 C162 46 162 70 157 92 C152 84 151 76 146 68 C126 72 100 70 84 60 C78 70 74 80 66 92Z" fill="#241d22"/>
+              <path d="M83 81 C88 76 96 76 101 80 M123 80 C128 76 136 76 141 81" class="brows" fill="none" stroke="#241d22" stroke-width="4.5" stroke-linecap="round"/>
+              <circle cx="93" cy="97" r="9.5" fill="#fff"/><circle cx="131" cy="97" r="9.5" fill="#fff"/>
+              <g class="look"><circle cx="93" cy="97" r="5.2" fill="#1f2a3a"/><circle cx="131" cy="97" r="5.2" fill="#1f2a3a"/><circle cx="95" cy="95" r="1.7" fill="#fff"/><circle cx="133" cy="95" r="1.7" fill="#fff"/></g>
+              <g class="lids slow" fill="#cb8f62"><circle cx="93" cy="97" r="10"/><circle cx="131" cy="97" r="10"/></g>
+              <path d="M112 100 C110 108 107 112 113 114" fill="none" stroke="#b5774d" stroke-width="3.5" stroke-linecap="round"/>
+              <path d="M97 131 C103 145 121 145 127 131 C118 134 106 134 97 131Z" fill="#fff"/>
+              <path d="M63 98 C58 6 166 6 161 98" fill="none" stroke="#e9ebee" stroke-width="8"/>
+              <rect x="53" y="86" width="19" height="36" rx="9" fill="#e4533f"/><rect x="152" y="86" width="19" height="36" rx="9" fill="#e4533f"/>
+            </g>
+            <g transform="translate(152 127) scale(.68)"><g class="hopper">
+            <g class="body">
+              <path d="M50 104 L46 130 L60 122 L74 130 L70 104Z" fill="#3f8f4f"/>
+              <path d="M60 8 C88 8 98 32 98 62 C98 94 82 114 60 114 C38 114 22 94 22 62 C22 32 32 8 60 8Z" fill="#66b85c"/>
+              <path d="M60 66 C76 66 84 76 82 90 C79 105 70 110 60 110 C50 110 41 105 38 90 C36 76 44 66 60 66Z" fill="#a9dc8f"/>
+              <path class="wing left" d="M25 58 C12 68 12 90 26 101 C35 90 36 70 25 58Z" fill="#3f8f4f"/>
+              <path class="wing right" d="M95 58 C108 68 108 90 94 101 C85 90 84 70 95 58Z" fill="#3f8f4f"/>
+              <path d="M56 9 C53 3 57 -1 61 3 C64 -2 70 2 66 9Z" fill="#3f8f4f"/>
+              <g class="head">
+                <ellipse cx="33" cy="56" rx="7" ry="4.5" fill="#f3a6a0"/><ellipse cx="87" cy="56" rx="7" ry="4.5" fill="#f3a6a0"/>
+                <circle cx="43" cy="40" r="13" fill="#fff"/><circle cx="77" cy="40" r="13" fill="#fff"/>
+                <g class="look"><circle cx="43" cy="40" r="7" fill="#1f2a3a"/><circle cx="77" cy="40" r="7" fill="#1f2a3a"/><circle cx="45.5" cy="37" r="2.3" fill="#fff"/><circle cx="79.5" cy="37" r="2.3" fill="#fff"/></g>
+                <g class="lids" fill="#57a64e"><circle cx="43" cy="40" r="13.6"/><circle cx="77" cy="40" r="13.6"/></g>
+                <path id="jaw" d="M53 56 C54 64 66 64 67 56Z" fill="#a83226"/>
+                <path d="M60 42 C70 42 73 50 69 56 C66 61 62 62 60 67 C58 62 54 61 51 56 C47 50 50 42 60 42Z" fill="#e4533f"/>
+              </g>
+              <path d="M47 113v7M52 114v7M68 114v7M73 113v7" stroke="#d98a3a" stroke-width="3.5" stroke-linecap="round"/>
+            </g>
+            </g></g>
+          </g>
+        </svg>
+        <button class="hit guy-hit" id="guy" type="button" aria-label="Poke the guy with headphones"></button>
+        <button class="hit bird-hit" id="parrot" type="button" aria-label="Poke the parrot"></button>
       </div>
-    </div>
+      <div>
+        <h1>Pritam Dash</h1>
+        <p class="intro" id="intro">I work on speech recognition and AI safety. I'm an independent researcher and an MCA student at Manipal University. Before this I worked on Greek speech models at <a href="https://trelis.com/">Trelis Research</a>.</p>
+        <nav aria-label="Contact and profiles">
+          <a href="mailto:ipritamdash@gmail.com">Email</a>
+          <a href="resume.pdf">Resume</a>
+          <a href="https://github.com/ipritamdash">GitHub</a>
+          <a href="https://huggingface.co/Tachyeon">Hugging Face</a>
+          <a href="https://www.linkedin.com/in/i-pritam-dash/">LinkedIn</a>
+        </nav>
+      </div>
+      <div class="listen" id="listen">
+        <div class="bubble">
+          <button id="play" type="button" aria-label="Play the test clip"><svg viewBox="0 0 24 24" aria-hidden="true"><path id="icon" d="M8 5v14l11-7z"/></svg></button>
+          <div class="said">
+            <p id="line" aria-live="polite">I repeat what I hear. Press play.</p>
+            <div class="heard"><p class="soft">What BlockScribe wrote:</p><p class="words" id="words">in the silence their dark fire kindled the dusk into a tawny glow</p></div>
+          </div>
+        </div>
+      </div>
+    </header>
 
-    <section class="row" aria-labelledby="research">
+    <section aria-labelledby="research">
       <h2 id="research">Research</h2>
-      <ul>
-        <li>
-          <h3><a href="https://drive.google.com/file/d/1bUnDGXMNN8E6CslgIo-qC94ALqU0xpHQ/view">Teaching a Block-Diffusion Language Model to Transcribe Speech</a></h3><time datetime="2026">2026</time>
-          <p>The BlockScribe paper, under review at ICASSP 2027. It gets 4.58% word error rate on LibriSpeech test-clean after training on 100 hours of speech, and 3.37% after reinforcement learning on 860 more hours.</p>
-        </li>
-        <li>
-          <h3><a href="https://github.com/ipritamdash/Safety">Safety of speculative decoding</a></h3><time datetime="2026">2026</time>
-          <p>We trained a draft model to sneak a harmless word of our choice past a defence called SSD. It worked on most training prompts but far fewer new ones. We also tried to make the big model answer requests it normally refuses, and that failed on every test prompt.</p>
-        </li>
-      </ul>
+      <article>
+        <h3><a href="https://drive.google.com/file/d/1bUnDGXMNN8E6CslgIo-qC94ALqU0xpHQ/view">BlockScribe: Teaching a Block-Diffusion Language Model to Transcribe Speech</a></h3>
+        <p class="soft">Under review at ICASSP 2027</p>
+        <p>It writes a transcript several tokens at a time instead of one by one. Word error rate on LibriSpeech test-clean is 4.58%, and 3.37% after reinforcement learning on 860 more hours of speech.</p>
+      </article>
+      <article>
+        <h3><a href="https://github.com/ipritamdash/Safety">Safety of Speculative Decoding</a></h3>
+        <p class="soft">Ongoing</p>
+        <p>A small model drafts the next words and a big model checks them. This project tests what a tampered small model can get past the big one.</p>
+        <p class="toy" id="toy" aria-live="polite" hidden></p>
+      </article>
     </section>
 
-    <section class="row" aria-labelledby="projects">
+    <section aria-labelledby="projects">
       <h2 id="projects">Projects</h2>
       <ul>
-        <li>
-          <h3><a href="https://github.com/ipritamdash/afp-indian-classical">Audio fingerprinting for Indian classical music</a></h3><time datetime="2026">2026</time>
-          <p>Compares five systems on the Saraga 1.5 recordings. There's a <a href="https://huggingface.co/spaces/Tachyeon/afp-indian-classical-demo">live demo</a>.</p>
-        </li>
-        <li>
-          <h3>Voice agents you can interrupt</h3><time datetime="2026">2026</time>
-          <p>Two self-hosted agents that listen and talk back without any outside API. One uses <a href="https://github.com/ipritamdash/maya-orphues-whole-pipeline">Orpheus&nbsp;3B</a> for the voice and the other uses <a href="https://github.com/ipritamdash/maya-csm1b-whole-pipeline">CSM&#8209;1B</a>.</p>
-        </li>
-        <li>
-          <h3><a href="https://github.com/ipritamdash/whisper-hindi-lora">Whisper for Hindi</a></h3><time datetime="2026">2026</time>
-          <p>LoRA fine-tuning that took word error rate on FLEURS from 35.56% to 22.25%.</p>
-        </li>
-        <li>
-          <h3><a href="https://github.com/ipritamdash/indian-art-music-separation">Indian classical music separation</a></h3><time datetime="2026">2026</time>
-          <p>Splits a recording into vocals, drums, bass and other instruments.</p>
-        </li>
+        <li><span><a href="https://github.com/ipritamdash/afp-indian-classical">Audio fingerprinting for Indian classical music</a> (<a href="https://huggingface.co/spaces/Tachyeon/afp-indian-classical-demo">demo</a>)</span> <time>2026</time></li>
+        <li><a href="https://github.com/ipritamdash/whisper-hindi-lora">Whisper fine-tuning for Hindi</a> <time>2026</time></li>
+        <li><span>Voice agents with <a href="https://github.com/ipritamdash/maya-orphues-whole-pipeline">Orpheus 3B</a> and <a href="https://github.com/ipritamdash/maya-csm1b-whole-pipeline">CSM-1B</a></span> <time>2026</time></li>
+        <li><a href="https://github.com/ipritamdash/indian-art-music-separation">Source separation for Indian classical music</a> <time>2026</time></li>
       </ul>
     </section>
 
-    <section class="row" aria-labelledby="experience">
+    <section aria-labelledby="experience">
       <h2 id="experience">Experience</h2>
-      <ul>
-        <li><h3>Trelis Research</h3><time>Feb – May 2026</time><p>Voice model developer on contract. Greek speech recognition and text to speech.</p></li>
-        <li><h3>HeyMaya</h3><time>Oct 2025 – Feb 2026</time><p>ML engineering advisor. Trained and deployed the model for its WhatsApp hiring assistant.</p></li>
-        <li><h3>Hero MotoCorp</h3><time>Jan – Jun 2025</time><p>Software development intern. Automated invoice checks.</p></li>
-        <li><h3>Ennovations Techserve</h3><time>May – Jul 2024</time><p>Data analyst intern.</p></li>
-        <li><h3>AIEC, IITM</h3><time>Dec 2023 – Jun 2025</time><p>Technical head. Ran eight ML workshops for 300+ students.</p></li>
+      <ul class="jobs">
+        <li><span>Trelis Research, voice model developer</span> <time>Feb – May 2026</time></li>
+        <li><span>HeyMaya, ML engineering advisor</span> <time>Oct 2025 – Feb 2026</time></li>
+        <li><span>Hero MotoCorp, software development intern</span> <time>Jan – Jun 2025</time></li>
+        <li><span>Ennovations Techserve, data analyst intern</span> <time>May – Jul 2024</time></li>
       </ul>
     </section>
-
-    <section class="row" aria-labelledby="education">
-      <h2 id="education">Education</h2>
-      <ul>
-        <li><h3>Manipal University</h3><time>2025 – 2027</time><p>Master of Computer Applications</p></li>
-        <li><h3>Maharshi Dayanand University</h3><time>2025</time><p>Bachelor of Computer Applications</p></li>
-      </ul>
-    </section>
+    <footer>Test clip from <a href="https://www.openslr.org/12">LibriSpeech</a>, CC BY 4.0</footer>
+    <audio id="clip" src="clip.flac" preload="none"></audio>
   </main>
+  <script src="site.js"></script>
 </body>
 </html>
