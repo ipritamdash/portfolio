@@ -1,0 +1,57 @@
+@font-face {
+  font-family: "Schibsted Grotesk";
+  src: url("schibsted-grotesk.woff2") format("woff2");
+  font-weight: 400 900;
+  font-display: swap;
+}
+:root {
+  color-scheme: light dark;
+  --bg: #ffffff;
+  --text: #1d2421;
+  --muted: #5f6a65;
+  --accent: #1f6b54;
+  --underline: #a9c9be;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #17201d; --text: #e6ebe8; --muted: #9fada7; --accent: #8fd0ba; --underline: #41695c; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 17px/1.55 "Schibsted Grotesk", system-ui, sans-serif;
+}
+main { max-width: 900px; margin: 0 auto; padding: 88px 32px 104px; }
+h1 { margin: 0 0 36px; font-size: 44px; font-weight: 700; line-height: 1.1; letter-spacing: -0.02em; }
+h2, h3 { margin: 0; font-size: inherit; font-weight: 650; text-wrap: balance; }
+p { margin: 0; max-width: 62ch; text-wrap: pretty; }
+a { color: var(--accent); text-decoration-color: var(--underline); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover { text-decoration-color: currentColor; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+.row { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px 48px; }
+section { margin-top: 60px; }
+h2 { color: var(--muted); }
+nav { display: flex; flex-direction: column; align-items: flex-start; gap: 5px; }
+.intro { display: grid; gap: 14px; }
+.intro p:first-child { font-size: 23px; font-weight: 500; line-height: 1.35; letter-spacing: -0.01em; max-width: 30em; text-wrap: balance; }
+ul { display: grid; gap: 26px; margin: 0; padding: 0; list-style: none; }
+li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 3px 24px; align-items: baseline; }
+li p { grid-column: 1 / -1; }
+time { color: var(--muted); font-size: 15px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+@media (max-width: 700px) {
+  main { padding: 40px 20px 64px; }
+  h1 { margin-bottom: 14px; font-size: 36px; }
+  .row { grid-template-columns: minmax(0, 1fr); }
+  .top { gap: 22px; }
+  .intro p:first-child { font-size: 21px; }
+  section { margin-top: 48px; }
+  nav { flex-flow: row wrap; gap: 0 13px; font-size: 15px; }
+  nav a { padding: 6px 0; }
+  h2 { font-size: 20px; }
+}
+@media (max-width: 480px) {
+  li { grid-template-columns: minmax(0, 1fr); }
+  time { font-size: 14px; }
+}
