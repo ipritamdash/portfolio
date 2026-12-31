@@ -95,24 +95,34 @@
       <article>
         <h3><a href="https://drive.google.com/file/d/1bUnDGXMNN8E6CslgIo-qC94ALqU0xpHQ/view">BlockScribe: Teaching a Block-Diffusion Language Model to Transcribe Speech</a></h3>
         <p class="soft">Under review at ICASSP 2027</p>
-        <p>It writes a transcript several tokens at a time instead of one by one. Word error rate on LibriSpeech test-clean is 4.58%, and 3.37% after reinforcement learning on 860 more hours of speech.</p>
+        <p>It writes a transcript several tokens at a time instead of one by one. The speech encoder stays frozen, and only an audio adapter and a decoder LoRA are trained. With 100 hours of speech it reaches 4.58% word error rate on LibriSpeech test-clean. A co-author’s reinforcement learning stage, on 860 more hours, brings it to 3.37%.</p>
       </article>
       <article>
         <h3><a href="https://github.com/ipritamdash/Safety">Safety of Speculative Decoding</a></h3>
         <p class="soft">Ongoing</p>
-        <p>A small model drafts the next words and a big model checks them. This project tests what a tampered small model can get past the big one.</p>
+        <p>A small model drafts the next words and a big model checks them. This project tests what a tampered small model can get past the big one. I built a harness that compares the checking rules and measures how each one changes refusals and output quality.</p>
         <p class="toy" id="toy" aria-live="polite" hidden></p>
       </article>
     </section>
 
     <section aria-labelledby="projects">
       <h2 id="projects">Projects</h2>
-      <ul>
-        <li><span><a href="https://github.com/ipritamdash/afp-indian-classical">Audio fingerprinting for Indian classical music</a> (<a href="https://huggingface.co/spaces/Tachyeon/afp-indian-classical-demo">demo</a>)</span> <time>2026</time></li>
-        <li><a href="https://github.com/ipritamdash/whisper-hindi-lora">Whisper fine-tuning for Hindi</a> <time>2026</time></li>
-        <li><span>Voice agents with <a href="https://github.com/ipritamdash/maya-orphues-whole-pipeline">Orpheus 3B</a> and <a href="https://github.com/ipritamdash/maya-csm1b-whole-pipeline">CSM-1B</a></span> <time>2026</time></li>
-        <li><a href="https://github.com/ipritamdash/indian-art-music-separation">Source separation for Indian classical music</a> <time>2026</time></li>
-      </ul>
+      <article>
+        <h3>Self-hosted streaming voice agent</h3>
+        <p>Speech recognition, a language model and text to speech in one streaming pipeline, and you can interrupt it mid-sentence. I ran it with two voices: <a href="https://github.com/ipritamdash/maya-orphues-whole-pipeline">Orpheus 3B</a> starts speaking in under 800 milliseconds, <a href="https://github.com/ipritamdash/maya-csm1b-whole-pipeline">CSM-1B</a> in about 1.3 seconds.</p>
+      </article>
+      <article>
+        <h3><a href="https://github.com/ipritamdash/indian-art-music-separation">Source separation for Indian classical music</a></h3>
+        <p>Splits a recording into vocals and instruments. It reaches 12.45 dB SDR on vocals, with a custom loss for harmonically complex Indian instruments, and was trained on a consumer-grade GPU.</p>
+      </article>
+      <article>
+        <h3><a href="https://github.com/ipritamdash/afp-indian-classical">Audio fingerprinting for Indian classical music</a></h3>
+        <p>Finds which recording a short clip came from. I compared five systems and retrained one of them. On one-second clips, that took its top-1 hit rate from 98.3% to 99.5%. <a href="https://huggingface.co/spaces/Tachyeon/afp-indian-classical-demo">Try the demo</a>.</p>
+      </article>
+      <article>
+        <h3><a href="https://github.com/ipritamdash/whisper-hindi-lora">Whisper fine-tuning for Hindi</a></h3>
+        <p>A LoRA on Whisper large-v3-turbo that cut word error rate on the FLEURS Hindi test set from 35.56% to 22.25%.</p>
+      </article>
     </section>
 
     <section aria-labelledby="experience">
